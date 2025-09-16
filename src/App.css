@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #f0f0f0;
+  display: flex;                
+  justify-content: center;     
+  align-items: center;         
+}
+
+
+.green-box {
+  border: 5px solid green;
+  padding: 20px;
+  background: #ccffcc;
+  max-width: 1000px; 
+  min-height: 20vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center; 
+  align-items: center;     
+}
+
+.blue-top,
+.blue-bot {
+  border: 5px solid blue;
+  padding: 15px;
+  background: #aee6f7;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 200px;     
+}
+
+.row,
+.row1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.peach {
+  flex: 1 1 150px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: peachpuff;
+  border: 4px solid salmon;
+  min-width: 230px; 
+  min-height: 80px;
+}
+
+.red {
+  display: flex;
+  background: lightpink;
+  justify-content: center;
+  align-items: center;
+  min-width: 200px;
+  min-height: 60px;
+  
+}
+
+.pink-left,
+.pink-right {
+  flex: 1;
+  border: 5px solid red;
+  min-height: 60px;
+}
+
+.mid-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 100%;
+  
+}
+
+.bpink {
+  flex: 1 1 200px;
+  background: lightpink;
+  border: 5px solid brown;
+ 
+}
+
+.right-col {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.spink {
+  flex: 1 1 100px;
+  background: lightpink;
+  border: 5px solid brown;
+  min-height: 100px;
+  min-width: 220px; 
+}
+
+.purple{
+  flex: 2 1 200px;
+  background: lavender;
+  border: 5px solid #7e54ca;
+  min-height: 80px;
+   min-width: 200px;
+}
+
+.speach {
+  flex: 1 1 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: peachpuff;
+  border: 5px solid salmon;
+  min-height: 80px;
+   min-width: 140px;
+}
