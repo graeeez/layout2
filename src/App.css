@@ -76,8 +76,11 @@ body {
   flex: 1;
   border: 5px solid red;
   min-height: 60px;
+  display: flex;           
+  justify-content: center; 
+  align-items: center;       
+  text-align: center;      
 }
-
 .mid-row {
   display: flex;
   gap: 10px;
