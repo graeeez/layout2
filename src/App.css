@@ -79,7 +79,8 @@ body {
   display: flex;           
   justify-content: center; 
   align-items: center;       
-  text-align: center;      
+  text-align: center;  
+  color: white ;   
 }
 .mid-row {
   display: flex;
@@ -127,5 +128,6 @@ body {
   background: peachpuff;
   border: 5px solid salmon;
   min-height: 80px;
-   min-width: 140px;
+  min-width: 140px;
+  color: white;
 }
